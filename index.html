@@ -240,6 +240,13 @@ p{margin:0 0 1em}
   .ug-mosaic{grid-auto-rows:170px}
   .ug-card .ug-embed{height:380px}
 }
+/* 11 Dec 2026 design fixes */
+.ug-hero::after{background:linear-gradient(90deg,rgba(10,32,35,.80) 0%,rgba(10,32,35,.60) 45%,rgba(10,32,35,.22) 100%)}
+.ug-hero-img{object-position:center 60%}
+@media (max-width:640px){.ug-hero::after{background:linear-gradient(180deg,rgba(10,32,35,.62) 0%,rgba(10,32,35,.78) 40%,rgba(10,32,35,.88) 100%)}}
+@media (min-width:901px){#ug-map{height:min(660px,calc(100vh - 150px))}}
+@media (min-width:1001px){.ug-work{align-items:start}.ug-card .ug-embed{height:340px}}
+@media (max-width:640px){.ug-mock{font-size:12px;padding:6px 16px;gap:4px 12px}}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 </head>
